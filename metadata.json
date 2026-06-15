@@ -1,0 +1,6 @@
+{
+  "name": "KM Alimentos",
+  "description": "Loja gourmet de alimentos premium para o seu dia a dia — palmitos, azeitonas, cogumelos e pescados selecionados, com atendimento também para lojistas e restaurantes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
